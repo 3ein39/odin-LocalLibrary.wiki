@@ -22,6 +22,9 @@ The Local Library application uses MongoDB as its database. Below is an overview
 
 - **Genre**: Contains information about book genres.
 
+- **BookInstance**: Represents individual physical copies of books, including their status (available, maintenance, etc.) and due date.
+
+
 ## Routes
 
 The application has various routes for different functionalities:
